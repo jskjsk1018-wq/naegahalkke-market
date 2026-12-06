@@ -123,9 +123,10 @@
   }
   .card-float img{border-radius:16px; aspect-ratio:1/1; object-fit:cover; width:100%}
   .card-float:hover{transform:rotate(0deg) scale(1.03)}
-  .cf1{width:250px; top:6px; left:4%; --r:-6deg}
-  .cf2{width:236px; top:64px; right:2%; --r:7deg}
-  .cf3{width:244px; bottom:4px; left:34%; --r:-3deg}
+  .cf1{width:238px; top:14px; left:0; --r:-6deg}
+  .cf2{width:218px; top:74px; right:0; --r:6deg}
+  .cf3{width:124px; bottom:14px; left:41%; --r:-3deg; padding:6px; border-radius:50%}
+  .cf3 img{border-radius:50%}
   .stamp{
     position:absolute; bottom:44px; right:4%; z-index:5;
     background:var(--navy); color:#fff; border-radius:18px;
@@ -270,7 +271,7 @@
     .stamp{bottom:8px; right:0}
     section{padding:58px 0}
   }
-  @media (max-width:1100px){ .cf1{width:214px} .cf2{width:202px} .cf3{width:210px} }
+  @media (max-width:1100px){ .cf1{width:206px} .cf2{width:196px} .cf3{width:112px; left:40%} }
   @media (max-width:560px){
     .wrap{width:min(1180px,100% - 32px)}
     .bar{height:62px}
@@ -278,7 +279,7 @@
     .brand{font-size:16px}
     h1{font-size:40px}
     .collage{height:330px}
-    .cf1{width:170px} .cf2{width:160px} .cf3{width:168px; left:34%}
+    .cf1{width:170px} .cf2{width:160px} .cf3{width:96px; left:39%}
     .stamp{display:none}
     .cta .btn{flex:1 1 100%}
   }
