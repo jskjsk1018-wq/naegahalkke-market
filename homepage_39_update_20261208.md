@@ -33,3 +33,15 @@
 - 카드 39장 · data-winter=1 8장 · data-hot=1 16장 · 구매 링크 39개(중복 0)
 - HTML 태그 밸런스 오류 0
 - 라이브 확인은 아래 curl 결과 참고 (README 하단 갱신)
+
+## 라이브 검증 (2026-12-08 16:1x, push 13d8b88)
+| 확인 | 결과 |
+|---|---|
+| `https://jskjsk1018-wq.github.io/naegahalkke-market/` | **200** (79,885 bytes) |
+| 페이지 내 스토어 카드 | **39장** (겨울 8 + 핫한 오늘템 16 + 기존 15) |
+| `data-winter="1"` / `data-hot="1"` | 8 / 16 |
+| `assets/winter_hot_1920x400.jpg` | **200** (147,051 bytes) |
+| `assets/winter_hot_750x600.jpg` | **200** (97,853 bytes) |
+| 기존 `hot_today_1920x400/750x600.jpg` | 200 / 200 |
+| 39종 대표이미지(`shop-phinf` 750x750) | **39/39 200** |
+| '31종' 잔여 문구 | 0건 |
