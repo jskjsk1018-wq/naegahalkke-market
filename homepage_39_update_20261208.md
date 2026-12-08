@@ -37,11 +37,12 @@
 ## 라이브 검증 (2026-12-08 16:1x, push 13d8b88)
 | 확인 | 결과 |
 |---|---|
-| `https://jskjsk1018-wq.github.io/naegahalkke-market/` | **200** (79,885 bytes) |
+| `https://jskjsk1018-wq.github.io/naegahalkke-market/` | **200** (79,884 bytes) |
 | 페이지 내 스토어 카드 | **39장** (겨울 8 + 핫한 오늘템 16 + 기존 15) |
 | `data-winter="1"` / `data-hot="1"` | 8 / 16 |
-| `assets/winter_hot_1920x400.jpg` | **200** (147,051 bytes) |
-| `assets/winter_hot_750x600.jpg` | **200** (97,853 bytes) |
+| `assets/winter_hot_1920x400.jpg` | **200** (146,679 bytes) |
+| `assets/winter_hot_750x600.jpg` | **200** (97,721 bytes) |
 | 기존 `hot_today_1920x400/750x600.jpg` | 200 / 200 |
 | 39종 대표이미지(`shop-phinf` 750x750) | **39/39 200** |
 | '31종' 잔여 문구 | 0건 |
+| 배너 가격 문구 | `9,900원부터`(최저가 기준) — `12,900원부터` 표기 정정 후 재배포(bf6c7c5) |
