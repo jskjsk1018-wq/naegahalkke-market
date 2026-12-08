@@ -21,7 +21,7 @@ DEEP = (66, 94, 128)
 BADGE = "겨울 한파 핫템"
 HEAD = "한파 대비 8종"
 SUB = "핫팩 | 문풍지 | 뽁뽁이 | 방한용품"
-TAGS = "무료배송  |  오늘 출고  |  12,900원부터"
+TAGS = "무료배송  |  오늘 출고  |  9,900원부터"
 
 
 def fnt(size):
@@ -188,7 +188,7 @@ for t in cells:
 
 d = ImageDraw.Draw(im)
 f_tag = fnt(26)
-for ln, y in (("무료배송 | 오늘 출고", 512), ("12,900원부터", 547)):
+for ln, y in (("무료배송 | 오늘 출고", 512), ("9,900원부터", 547)):
     wl = tracked_w(d, ln, f_tag, 0)
     d.text(((W - wl) // 2, y), ln, font=f_tag, fill=(120, 132, 146))
 mob = os.path.join(OUT, "winter_hot_750x600.jpg")
