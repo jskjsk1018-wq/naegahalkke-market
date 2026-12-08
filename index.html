@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>내가할게 마켓 · 온잇픽이 고른 싸고 좋은 핫템</title>
-<meta name="description" content="내가할게 마켓 — 온잇픽(I'm on it)이 직접 비교하고 평점·리뷰까지 확인한 생활 핫템 39종. 오늘 뜨는 신상 16종과 겨울 한파 핫템 8종을 맨 앞에 모았습니다.">
+<meta name="description" content="내가할게 마켓 — 온잇픽(I'm on it)이 직접 비교하고 평점·리뷰까지 확인한 생활 핫템 44종. 오늘 뜨는 신상 16종과 겨울 핫템 13종(겨울 양말 5종 포함)을 맨 앞에 모았습니다.">
 <meta property="og:title" content="내가할게 마켓 · I'm on it">
 <meta property="og:description" content="온잇픽이 검증한 싸고 좋은 핫템만 모았습니다. 매일 1~2만 원대 생활 꿀템.">
 <meta property="og:image" content="https://jskjsk1018-wq.github.io/naegahalkke-market/assets/banner.jpg">
@@ -365,6 +365,22 @@
   }
   .winter-links a:hover{background:#1A6AA8}
 
+  /* ── 겨울 양말 ───────────────────────── */
+  .cats button.is-sockbtn{
+    background:#EAF4FD; border-color:#A9CEEA; color:#155C93;
+    box-shadow:0 6px 16px rgba(32,122,194,.12);
+  }
+  .cats button.is-sockbtn em{font-style:normal; font-size:10px; font-weight:800; letter-spacing:.06em; color:#5E9AC9}
+  .cats button.is-sockbtn:hover{background:#DCEDFA; border-color:#8FBFE2; transform:translateY(-2px)}
+  .cats button.is-sockbtn.is-on{background:#207AC2; border-color:#207AC2; color:#fff}
+  .cats button.is-sockbtn.is-on em{color:#D6ECFB}
+  .prod.is-socks .rank.socks{background:#207AC2; color:#fff; box-shadow:0 4px 12px rgba(32,122,194,.26)}
+  .winter-cta{display:flex; flex-wrap:wrap; gap:10px}
+  .winter-links a.sock-link{
+    background:#fff; color:#155C93; border:1.5px solid #A9CEEA; box-shadow:none;
+  }
+  .winter-links a.sock-link:hover{background:#EAF4FD; color:#155C93}
+
   /* ── 반응형 ─────────────────────────── */
   @media (max-width:960px){
     .hero .wrap{grid-template-columns:1fr; padding:44px 0 56px; gap:8px}
@@ -389,6 +405,8 @@
     .cf1{width:170px} .cf2{width:160px} .cf3{width:96px; left:39%}
     .stamp{display:none}
     .cta .btn{flex:1 1 100%}
+    .rank{top:10px; left:10px; font-size:10.5px; padding:5px 9px}
+    .new{top:10px; right:10px; font-size:10px; padding:4px 8px}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition:none !important; animation:none !important}
@@ -405,7 +423,7 @@
       <span>내가할게 마켓<small>I'M ON IT</small></span>
     </a>
     <nav class="main">
-      <a href="#store">내 스토어 39종</a>
+      <a href="#store">내 스토어 44종</a>
       <a href="#hot">🔥 핫한 오늘템</a>
       <a href="#products">브랜드 비교 픽</a>
       <a href="#channels">리뷰 채널</a>
@@ -427,7 +445,7 @@
         <p class="sub">매일 1~2만 원대 생활 꿀템을 직접 비교하고, 평점과 리뷰·단점까지 확인한 것만 올립니다. 광고로 고른 상품은 없습니다.</p>
         <div class="cta">
           <a class="btn btn-primary" href="#hot">🔥 핫한 오늘템 16종 보기 →</a>
-          <a class="btn btn-cold" href="#winter">❄️ 겨울 한파 핫템 8종 →</a>
+          <a class="btn btn-cold" href="#winter">❄️ 겨울 핫템 13종 →</a>
           <a class="btn btn-ghost" href="https://www.youtube.com/@onitpick" target="_blank" rel="noopener">온잇픽 쇼츠 보기</a>
         </div>
         <div class="chips">
@@ -447,7 +465,7 @@
   </section>
 
   <div class="notice">
-    <b>『내가할게 마켓』 스마트스토어 39종 오픈!</b> — 오늘 뜨는 <em>신상 16종</em>과 <em>❄️ 겨울 한파 핫템 8종</em>부터 바로 결제할 수 있습니다.
+    <b>『내가할게 마켓』 스마트스토어 44종 오픈!</b> — 오늘 뜨는 <em>신상 16종</em>과 <em>❄️ 겨울 핫템 13종(양말 5종 포함)</em>부터 바로 결제할 수 있습니다.
   </div>
 
   <!-- 🔥 핫한 오늘템 -->
@@ -456,7 +474,7 @@
       <div class="sec-head hot-head">
         <span class="sec-tag">Hot Today</span>
         <h2>🔥 핫한 오늘템 — 오늘 뜨는 신상 16종</h2>
-        <p>오늘 스마트스토어에 새로 올린 16종만 모았습니다. 수납·주방·뷰티·데스크·세탁·겨울 보온, 15,900~26,900원대 전부 무료배송입니다. 겨울 한파 8종은 아래 ❄️ 배너에서 따로 모아 볼 수 있습니다.</p>
+        <p>오늘 스마트스토어에 새로 올린 16종만 모았습니다. 수납·주방·뷰티·데스크·세탁·겨울 보온, 15,900~26,900원대 전부 무료배송입니다. 겨울 핫템 13종(양말 5종 포함)은 아래 ❄️ 배너에서 따로 모아 볼 수 있습니다.</p>
       </div>
       <a class="hot-banner js-hot-jump" href="#storeGrid">
         <picture>
@@ -476,17 +494,20 @@
     <div class="wrap">
       <div class="sec-head hot-head">
         <span class="sec-tag">Winter Hot</span>
-        <h2>❄️ 겨울 한파 핫템 — 한파 대비 8종</h2>
-        <p>오늘 새로 올린 겨울 8종만 모았습니다. 핫팩·문풍지·뽁뽁이·수도 동파 커버까지, 9,900~19,900원대 전부 무료배송입니다.</p>
+        <h2>❄️ 겨울 핫템 — 한파 대비 8종 + 겨울 양말 5종 = 13종</h2>
+        <p>핫팩·문풍지·뽁뽁이·수도 동파 커버 8종에, 오늘 새로 올린 겨울 양말 5종까지 13종을 모았습니다. 9,900~28,900원대 전부 무료배송입니다.</p>
       </div>
       <a class="winter-banner js-winter-jump" href="#storeGrid">
         <picture>
           <source media="(max-width: 700px)" srcset="assets/winter_hot_750x600.jpg">
-          <img src="assets/winter_hot_1920x400.jpg" alt="겨울 한파 핫템 — 한파 대비 8종 · 핫팩·문풍지·뽁뽁이·방한용품 · 무료배송 · 오늘 출고 · 9,900원부터">
+          <img src="assets/winter_hot_1920x400.jpg" alt="겨울 핫템 — 13종 · 핫팩·문풍지·뽁뽁이·방한용품·겨울양말 · 무료배송 · 오늘 출고 · 9,900원부터">
         </picture>
       </a>
       <div class="winter-links">
-        <a class="js-winter-jump" href="#storeGrid">겨울 핫템 8종 바로 보기 →</a>
+        <div class="winter-cta">
+          <a class="js-winter-jump" href="#storeGrid">겨울 핫템 13종 바로 보기 →</a>
+          <a class="js-sock-jump sock-link" href="#storeGrid">🧦 겨울 양말 5종만 보기 →</a>
+        </div>
         <span>9,900원부터 · 전 상품 무료배송 · 반품 6,000원 · 교환 10,000원</span>
       </div>
     </div>
@@ -497,18 +518,19 @@
     <div class="wrap">
       <div class="sec-head">
         <span class="sec-tag">My Store</span>
-        <h2>내 스마트스토어 39종</h2>
-        <p>오늘 등록한 겨울 한파 핫템 8종과 신상 16종을 맨 앞에 놓았습니다. 상품명·판매가는 스토어와 같고, 39종 모두 무료배송(제주 +3,000원 / 도서산간 +5,000원)입니다.</p>
+        <h2>내 스마트스토어 44종</h2>
+        <p>오늘 등록한 겨울 양말 5종과 겨울 핫템 8종, 신상 16종을 맨 앞에 놓았습니다. 상품명·판매가는 스토어와 같고, 44종 모두 무료배송(제주 +3,000원 / 도서산간 +5,000원)입니다.</p>
       </div>
 
       <div class="cats" role="group" aria-label="상품 카테고리 필터">
         <button type="button" class="is-hotbtn" data-cat="hot" aria-pressed="false">🔥 핫한 오늘템 <em>16</em></button>
-        <button type="button" class="is-coldbtn" data-cat="winter" aria-pressed="false">❄️ 겨울 핫템 <em>8</em></button>
-        <button type="button" class="is-on" data-cat="all" aria-pressed="true">전체 39</button>
+        <button type="button" class="is-coldbtn" data-cat="winter" aria-pressed="false">❄️ 겨울 핫템 <em>13</em></button>
+        <button type="button" class="is-sockbtn" data-cat="socks" aria-pressed="false">🧦 겨울 양말 <em>5</em></button>
+        <button type="button" class="is-on" data-cat="all" aria-pressed="true">전체 44</button>
         <button type="button" data-cat="수납·정리" aria-pressed="false">수납·정리 <span class="n">7</span></button>
         <button type="button" data-cat="주방·생활" aria-pressed="false">주방·생활 <span class="n">5</span></button>
         <button type="button" data-cat="데스크·소품" aria-pressed="false">데스크·소품 <span class="n">5</span></button>
-        <button type="button" data-cat="겨울 보온" aria-pressed="false">겨울 보온 <span class="n">8</span></button>
+        <button type="button" data-cat="겨울 보온" aria-pressed="false">겨울 보온 <span class="n">13</span></button>
         <button type="button" data-cat="뷰티소품" aria-pressed="false">뷰티소품 <span class="n">3</span></button>
         <button type="button" data-cat="세탁·건조" aria-pressed="false">세탁·건조 <span class="n">2</span></button>
         <button type="button" data-cat="패션잡화" aria-pressed="false">패션잡화 <span class="n">3</span></button>
@@ -517,9 +539,79 @@
         <button type="button" data-cat="문구·다이어리" aria-pressed="false">문구·다이어리 <span class="n">1</span></button>
         <a class="store-all" href="https://smartstore.naver.com/petttman/category/2sWE16UFqsit0xbu9XStl_ALL_PRODUCT?cp=1" target="_blank" rel="noopener nofollow">스마트스토어에서 전체 보기 →</a>
       </div>
-      <p class="filter-note" aria-live="polite"><b>39종</b> 전체 표시 중</p>
+      <p class="filter-note" aria-live="polite"><b>44종</b> 전체 표시 중</p>
 
       <div class="grid" id="storeGrid">
+        <article class="prod is-winter is-socks" data-cat="겨울 보온" data-hot="0" data-winter="1" data-socks="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_225/1796718375992U1Xc0_JPEG/3996279807266099_398193346.jpg?type=f750_750" alt="남자 수면양말 새침 10켤레 세트 겨울 극세사 보온 남성 실내양말" loading="lazy"><span class="rank socks">🧦 겨울 양말</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>겨울 보온</i></span>
+            <h3>남자 수면양말 새침 10켤레 세트 겨울 극세사 보온 남성 실내양말</h3>
+            <div class="price"><span class="now">25,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934577583" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter is-socks" data-cat="겨울 보온" data-hot="0" data-winter="1" data-socks="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_116/1796718363590qe3n4_JPEG/3996267395702951_878967038.jpg?type=f750_750" alt="여성 털덧신 부엉이 10켤레 세트 겨울 방한 실내 수면양말" loading="lazy"><span class="rank socks">🧦 겨울 양말</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>겨울 보온</i></span>
+            <h3>여성 털덧신 부엉이 10켤레 세트 겨울 방한 실내 수면양말</h3>
+            <div class="price"><span class="now">28,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934577211" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter is-socks" data-cat="겨울 보온" data-hot="0" data-winter="1" data-socks="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_68/1796718342950ytVJB_JPEG/38175938128567345_2015995189.jpg?type=f750_750" alt="남자 장목파일 이중바닥 양말 10켤레 스포츠 등산 러닝 쿠션" loading="lazy"><span class="rank socks">🧦 겨울 양말</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>겨울 보온</i></span>
+            <h3>남자 장목파일 이중바닥 양말 10켤레 스포츠 등산 러닝 쿠션</h3>
+            <div class="price"><span class="now">18,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934576593" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter is-socks" data-cat="겨울 보온" data-hot="0" data-winter="1" data-socks="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_244/1796718329530LYKqD_JPEG/3996233345523189_578979270.jpg?type=f750_750" alt="여자 수면양말 프리미엄 10켤레 세트 겨울 극세사 보온 실내양말" loading="lazy"><span class="rank socks">🧦 겨울 양말</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>겨울 보온</i></span>
+            <h3>여자 수면양말 프리미엄 10켤레 세트 겨울 극세사 보온 실내양말</h3>
+            <div class="price"><span class="now">21,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934576232" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter is-socks" data-cat="겨울 보온" data-hot="0" data-winter="1" data-socks="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_169/1796718175680c2Xr9_JPEG/130851010814010052_2103577525.jpg?type=f750_750" alt="남자 방한 통파일 양말 10켤레 세트 겨울 두꺼운 보온 등산 출근" loading="lazy"><span class="rank socks">🧦 겨울 양말</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>겨울 보온</i></span>
+            <h3>남자 방한 통파일 양말 10켤레 세트 겨울 두꺼운 보온 등산 출근</h3>
+            <div class="price"><span class="now">23,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934575330" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
         <article class="prod is-winter" data-cat="겨울 보온" data-hot="0" data-winter="1">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_5/1796712717482YpUYB_JPEG/42031897415551547_892519052.jpg?type=f750_750" alt="대용량 핫팩 100g 20매 흔드는 손난로 겨울 캠핑 군용" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
@@ -1155,7 +1247,7 @@
 
       <p class="shop-note">
         <span>🛒</span>
-        <span><b>위 「내 스토어」 39종은 스마트스토어에서 바로 결제할 수 있습니다.</b> 이 자리는 각 브랜드 공식 판매 페이지로 연결합니다.
+        <span><b>위 「내 스토어」 44종은 스마트스토어에서 바로 결제할 수 있습니다.</b> 이 자리는 각 브랜드 공식 판매 페이지로 연결합니다.
         (대가성 광고·제휴 링크는 넣지 않았습니다.)</span>
       </p>
     </div>
@@ -1291,7 +1383,7 @@
   })();
 </script>
 <script>
-  /* 카테고리 필터 — 39종(겨울 핫템 8 · 핫한 오늘템 16) */
+  /* 카테고리 필터 — 44종(겨울 핫템 13 · 겨울 양말 5 · 핫한 오늘템 16) */
   (function () {
     var chips = document.querySelectorAll('.cats [data-cat]');
     var cards = document.querySelectorAll('#storeGrid .prod');
@@ -1304,6 +1396,7 @@
         var ok = cat === 'all'
           || (cat === 'hot' ? c.dataset.hot === '1'
             : cat === 'winter' ? c.dataset.winter === '1'
+            : cat === 'socks' ? c.dataset.socks === '1'
             : c.dataset.cat === cat);
         c.hidden = !ok;
         if (ok) shown++;
@@ -1315,6 +1408,7 @@
       });
       if (note) {
         var lead = cat === 'winter' ? '❄️ 겨울 핫템 <b>' + shown + '종</b>'
+          : cat === 'socks' ? '🧦 겨울 양말 <b>' + shown + '종</b>'
           : cat === 'hot' ? '🔥 핫한 오늘템 <b>' + shown + '종</b>'
           : cat === 'all' ? '<b>' + shown + '종</b> 전체'
           : '<b>' + shown + '종</b>';
@@ -1337,8 +1431,14 @@
     document.querySelectorAll('.js-winter-jump').forEach(function (a) {
       a.addEventListener('click', function () { apply('winter'); });
     });
+    document.querySelectorAll('.js-sock-jump').forEach(function (a) {
+      a.addEventListener('click', function () { apply('socks'); });
+    });
 
-    function fromHash() { if (location.hash === '#winter') apply('winter'); }
+    function fromHash() {
+      if (location.hash === '#winter') apply('winter');
+      else if (location.hash === '#socks') apply('socks');
+    }
     apply('all');
     window.addEventListener('hashchange', fromHash);
     fromHash();
