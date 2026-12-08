@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>내가할게 마켓 · 온잇픽이 고른 싸고 좋은 핫템</title>
-<meta name="description" content="내가할게 마켓 — 온잇픽(I'm on it)이 직접 비교하고 평점·리뷰까지 확인한 생활 핫템 31종. 오늘 뜨는 신상 16종을 맨 앞에 모았습니다.">
+<meta name="description" content="내가할게 마켓 — 온잇픽(I'm on it)이 직접 비교하고 평점·리뷰까지 확인한 생활 핫템 39종. 오늘 뜨는 신상 16종과 겨울 한파 핫템 8종을 맨 앞에 모았습니다.">
 <meta property="og:title" content="내가할게 마켓 · I'm on it">
 <meta property="og:description" content="온잇픽이 검증한 싸고 좋은 핫템만 모았습니다. 매일 1~2만 원대 생활 꿀템.">
 <meta property="og:image" content="https://jskjsk1018-wq.github.io/naegahalkke-market/assets/banner.jpg">
@@ -330,6 +330,41 @@
   .rank.hot{background:#E4572E; color:#fff; box-shadow:0 4px 12px rgba(228,87,46,.28)}
   #storeGrid .prod[hidden]{display:none}
 
+  /* ── 겨울 한파 핫템 ─────────────────── */
+  .btn-cold{
+    background:#207AC2; color:#fff; border-color:#207AC2;
+    box-shadow:0 10px 24px rgba(32,122,194,.22);
+  }
+  .btn-cold:hover{background:#1A6AA8; border-color:#1A6AA8; box-shadow:0 16px 30px rgba(32,122,194,.28)}
+  .cats button.is-coldbtn{
+    background:#207AC2; border-color:#207AC2; color:#fff;
+    box-shadow:0 6px 16px rgba(32,122,194,.22);
+  }
+  .cats button.is-coldbtn em{font-style:normal; font-size:10px; font-weight:800; letter-spacing:.06em; color:#D6ECFB}
+  .cats button.is-coldbtn:hover{background:#1A6AA8; border-color:#1A6AA8; transform:translateY(-2px)}
+  .cats button.is-coldbtn.is-on{background:#155C93; border-color:#155C93}
+  .prod.is-winter{border-color:#C7E1F4}
+  .prod.is-winter:hover{border-color:#9EC8E8}
+  .rank.winter{background:#207AC2; color:#fff; box-shadow:0 4px 12px rgba(32,122,194,.26)}
+  .winter-sec{padding:56px 0 0; background:var(--paper)}
+  .winter-banner{
+    display:block; border-radius:24px; overflow:hidden;
+    border:1px solid #CFE4F5; box-shadow:var(--shadow); background:#EAF4FD;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .winter-banner:hover{transform:translateY(-3px); box-shadow:0 24px 54px rgba(20,33,61,.16)}
+  .winter-banner img{width:100%; height:auto; display:block}
+  .winter-links{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    gap:10px; margin-top:16px; font-size:13.5px; color:var(--muted); font-weight:600;
+  }
+  .winter-links a{
+    display:inline-flex; align-items:center; gap:6px;
+    background:#207AC2; color:#fff; font-weight:700;
+    padding:10px 18px; border-radius:999px;
+  }
+  .winter-links a:hover{background:#1A6AA8}
+
   /* ── 반응형 ─────────────────────────── */
   @media (max-width:960px){
     .hero .wrap{grid-template-columns:1fr; padding:44px 0 56px; gap:8px}
@@ -370,7 +405,7 @@
       <span>내가할게 마켓<small>I'M ON IT</small></span>
     </a>
     <nav class="main">
-      <a href="#store">내 스토어 31종</a>
+      <a href="#store">내 스토어 39종</a>
       <a href="#hot">🔥 핫한 오늘템</a>
       <a href="#products">브랜드 비교 픽</a>
       <a href="#channels">리뷰 채널</a>
@@ -392,6 +427,7 @@
         <p class="sub">매일 1~2만 원대 생활 꿀템을 직접 비교하고, 평점과 리뷰·단점까지 확인한 것만 올립니다. 광고로 고른 상품은 없습니다.</p>
         <div class="cta">
           <a class="btn btn-primary" href="#hot">🔥 핫한 오늘템 16종 보기 →</a>
+          <a class="btn btn-cold" href="#winter">❄️ 겨울 한파 핫템 8종 →</a>
           <a class="btn btn-ghost" href="https://www.youtube.com/@onitpick" target="_blank" rel="noopener">온잇픽 쇼츠 보기</a>
         </div>
         <div class="chips">
@@ -411,7 +447,7 @@
   </section>
 
   <div class="notice">
-    <b>『내가할게 마켓』 스마트스토어 31종 오픈!</b> — 오늘 뜨는 <em>신상 16종</em>부터 바로 결제할 수 있습니다.
+    <b>『내가할게 마켓』 스마트스토어 39종 오픈!</b> — 오늘 뜨는 <em>신상 16종</em>과 <em>❄️ 겨울 한파 핫템 8종</em>부터 바로 결제할 수 있습니다.
   </div>
 
   <!-- 🔥 핫한 오늘템 -->
@@ -420,7 +456,7 @@
       <div class="sec-head hot-head">
         <span class="sec-tag">Hot Today</span>
         <h2>🔥 핫한 오늘템 — 오늘 뜨는 신상 16종</h2>
-        <p>오늘 스마트스토어에 새로 올린 16종만 모았습니다. 수납·주방·뷰티·데스크·세탁·겨울 보온, 15,900~26,900원대 전부 무료배송입니다.</p>
+        <p>오늘 스마트스토어에 새로 올린 16종만 모았습니다. 수납·주방·뷰티·데스크·세탁·겨울 보온, 15,900~26,900원대 전부 무료배송입니다. 겨울 한파 8종은 아래 ❄️ 배너에서 따로 모아 볼 수 있습니다.</p>
       </div>
       <a class="hot-banner js-hot-jump" href="#storeGrid">
         <picture>
@@ -435,33 +471,168 @@
     </div>
   </section>
 
+  <!-- ❄️ 겨울 한파 핫템 -->
+  <section id="winter" class="winter-sec">
+    <div class="wrap">
+      <div class="sec-head hot-head">
+        <span class="sec-tag">Winter Hot</span>
+        <h2>❄️ 겨울 한파 핫템 — 한파 대비 8종</h2>
+        <p>오늘 새로 올린 겨울 8종만 모았습니다. 핫팩·문풍지·뽁뽁이·수도 동파 커버까지, 9,900~19,900원대 전부 무료배송입니다.</p>
+      </div>
+      <a class="winter-banner js-winter-jump" href="#storeGrid">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/winter_hot_750x600.jpg">
+          <img src="assets/winter_hot_1920x400.jpg" alt="겨울 한파 핫템 — 한파 대비 8종 · 핫팩·문풍지·뽁뽁이·방한용품 · 무료배송 · 오늘 출고 · 12,900원부터">
+        </picture>
+      </a>
+      <div class="winter-links">
+        <a class="js-winter-jump" href="#storeGrid">겨울 핫템 8종 바로 보기 →</a>
+        <span>9,900원부터 · 전 상품 무료배송 · 반품 6,000원 · 교환 10,000원</span>
+      </div>
+    </div>
+  </section>
+
   <!-- 내 스마트스토어 -->
   <section id="store">
     <div class="wrap">
       <div class="sec-head">
         <span class="sec-tag">My Store</span>
-        <h2>내 스마트스토어 31종</h2>
-        <p>오늘 등록한 신상 16종을 맨 앞에 놓았습니다. 상품명·판매가는 스토어와 같고, 31종 모두 무료배송(제주 +3,000원 / 도서산간 +5,000원)입니다.</p>
+        <h2>내 스마트스토어 39종</h2>
+        <p>오늘 등록한 겨울 한파 핫템 8종과 신상 16종을 맨 앞에 놓았습니다. 상품명·판매가는 스토어와 같고, 39종 모두 무료배송(제주 +3,000원 / 도서산간 +5,000원)입니다.</p>
       </div>
 
       <div class="cats" role="group" aria-label="상품 카테고리 필터">
         <button type="button" class="is-hotbtn" data-cat="hot" aria-pressed="false">🔥 핫한 오늘템 <em>16</em></button>
-        <button type="button" class="is-on" data-cat="all" aria-pressed="true">전체 31</button>
+        <button type="button" class="is-coldbtn" data-cat="winter" aria-pressed="false">❄️ 겨울 핫템 <em>8</em></button>
+        <button type="button" class="is-on" data-cat="all" aria-pressed="true">전체 39</button>
         <button type="button" data-cat="수납·정리" aria-pressed="false">수납·정리 <span class="n">7</span></button>
         <button type="button" data-cat="주방·생활" aria-pressed="false">주방·생활 <span class="n">5</span></button>
         <button type="button" data-cat="데스크·소품" aria-pressed="false">데스크·소품 <span class="n">5</span></button>
-        <button type="button" data-cat="겨울 보온" aria-pressed="false">겨울 보온 <span class="n">5</span></button>
+        <button type="button" data-cat="겨울 보온" aria-pressed="false">겨울 보온 <span class="n">8</span></button>
         <button type="button" data-cat="뷰티소품" aria-pressed="false">뷰티소품 <span class="n">3</span></button>
         <button type="button" data-cat="세탁·건조" aria-pressed="false">세탁·건조 <span class="n">2</span></button>
-        <button type="button" data-cat="패션잡화" aria-pressed="false">패션잡화 <span class="n">2</span></button>
+        <button type="button" data-cat="패션잡화" aria-pressed="false">패션잡화 <span class="n">3</span></button>
+        <button type="button" data-cat="방한·단열" aria-pressed="false">방한·단열 <span class="n">4</span></button>
         <button type="button" data-cat="차량·수납" aria-pressed="false">차량·수납 <span class="n">1</span></button>
         <button type="button" data-cat="문구·다이어리" aria-pressed="false">문구·다이어리 <span class="n">1</span></button>
         <a class="store-all" href="https://smartstore.naver.com/petttman/category/2sWE16UFqsit0xbu9XStl_ALL_PRODUCT?cp=1" target="_blank" rel="noopener nofollow">스마트스토어에서 전체 보기 →</a>
       </div>
-      <p class="filter-note" aria-live="polite"><b>31종</b> 표시 중</p>
+      <p class="filter-note" aria-live="polite"><b>39종</b> 전체 표시 중</p>
 
       <div class="grid" id="storeGrid">
-        <article class="prod is-hot" data-cat="뷰티소품" data-hot="1">
+        <article class="prod is-winter" data-cat="겨울 보온" data-hot="0" data-winter="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_5/1796712717482YpUYB_JPEG/42031897415551547_892519052.jpg?type=f750_750" alt="대용량 핫팩 100g 20매 흔드는 손난로 겨울 캠핑 군용" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>겨울 보온</i></span>
+            <h3>대용량 핫팩 100g 20매 흔드는 손난로 겨울 캠핑 군용</h3>
+            <div class="price"><span class="now">12,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934375142" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter" data-cat="겨울 보온" data-hot="0" data-winter="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_115/1796712816252KEHvq_JPEG/3990720071836974_1484028665.jpg?type=f750_750" alt="붙이는 핫팩 30매 발열패치 옷속 양말 손난로 대용" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>겨울 보온</i></span>
+            <h3>붙이는 핫팩 30매 발열패치 옷속 양말 손난로 대용</h3>
+            <div class="price"><span class="now">9,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934375836" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter" data-cat="겨울 보온" data-hot="0" data-winter="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_237/17967128737273f3h0_JPEG/130845693869061977_544289719.jpg?type=f750_750" alt="오토바이 핸드워머 방한 커버 2세트 겨울 바이크 보온" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>겨울 보온</i></span>
+            <h3>오토바이 핸드워머 방한 커버 2세트 겨울 바이크 보온</h3>
+            <div class="price"><span class="now">19,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934378256" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter" data-cat="패션잡화" data-hot="0" data-winter="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_122/1796712893638M1ps2_JPEG/130845728764028046_722322992.jpg?type=f750_750" alt="보송보송 털귀마개 2개 접이식 방한 귀도리 겨울" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>패션잡화</i></span>
+            <h3>보송보송 털귀마개 2개 접이식 방한 귀도리 겨울</h3>
+            <div class="price"><span class="now">12,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934378924" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter" data-cat="방한·단열" data-hot="0" data-winter="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_271/1796712826529hytAs_JPEG/38170421695087133_587713844.jpg?type=f750_750" alt="실리콘 문풍지 5개 세트 창문 문틈 외풍차단 틈새막이" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>방한·단열</i></span>
+            <h3>실리콘 문풍지 5개 세트 창문 문틈 외풍차단 틈새막이</h3>
+            <div class="price"><span class="now">14,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934376363" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter" data-cat="방한·단열" data-hot="0" data-winter="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_242/1796712840706ps7oh_JPEG/6626282833000550_2043267986.jpg?type=f750_750" alt="풍지판 2매 창문 틈새 외풍차단 방풍판 국산 3세트" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>방한·단열</i></span>
+            <h3>풍지판 2매 창문 틈새 외풍차단 방풍판 국산 3세트</h3>
+            <div class="price"><span class="now">12,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934376866" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter" data-cat="방한·단열" data-hot="0" data-winter="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_37/1796712858670BTjgL_JPEG/130845649780707706_647686578.jpg?type=f750_750" alt="국산 단열 뽁뽁이 5m 창문 에어캡 방한 단열시트" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>방한·단열</i></span>
+            <h3>국산 단열 뽁뽁이 5m 창문 에어캡 방한 단열시트</h3>
+            <div class="price"><span class="now">15,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934377604" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-winter" data-cat="방한·단열" data-hot="0" data-winter="1">
+          <div class="thumb">
+            <img src="https://shop-phinf.pstatic.net/20261208_153/1796712908487T6TXB_JPEG/125804079748870612_706066413.jpg?type=f750_750" alt="수도 동파방지 커버 4개 세트 야외 수도꼭지 보온 덮개" loading="lazy"><span class="rank winter">❄️ 겨울 핫템</span><span class="new">NEW</span>
+          </div>
+          <div class="prod-body">
+            <span class="brandline">내가할게 마켓 <i>방한·단열</i></span>
+            <h3>수도 동파방지 커버 4개 세트 야외 수도꼭지 보온 덮개</h3>
+            <div class="price"><span class="now">12,900원</span></div>
+            <p class="ship">무료배송 · 반품 6,000원</p>
+            <div class="prod-actions">
+              <a class="btn-buy" href="https://smartstore.naver.com/petttman/products/13934379583" target="_blank" rel="noopener nofollow">스토어에서 구매하기</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod is-hot" data-cat="뷰티소품" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_188/17967071103171txm2_JPEG/38164705493432619_388479039.jpg?type=f750_750" alt="볼륨 헤어브러쉬 3종 세트 6개 롤빗 쿠션빗 갈비빗" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -475,7 +646,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="주방·생활" data-hot="1">
+        <article class="prod is-hot" data-cat="주방·생활" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_289/1796707170323T16wP_JPEG/125798341580751192_635494493.jpg?type=f750_750" alt="360도 회전 트레이 2개 세트 양념통 냉장고 정리" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -489,7 +660,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="데스크·소품" data-hot="1">
+        <article class="prod is-hot" data-cat="데스크·소품" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_81/1796707180242cvziq_JPEG/59172395368958475_539410546.jpg?type=f750_750" alt="흔들 발받침대 지압 사무실 책상 발판 3색" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -503,7 +674,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="겨울 보온" data-hot="1">
+        <article class="prod is-hot" data-cat="겨울 보온" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_206/1796707190325x2bsG_JPEG/6620632432137581_365580155.jpg?type=f750_750" alt="보온 물주머니 2개 세트 손잡이 온수 찜질팩" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -517,7 +688,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="데스크·소품" data-hot="1">
+        <article class="prod is-hot" data-cat="데스크·소품" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_244/1796707042871NxNCn_JPEG/38164638048425391_1606190560.jpg?type=f750_750" alt="가죽 하트 손목받침대 3개 세트 국내제작" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -531,7 +702,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="데스크·소품" data-hot="1">
+        <article class="prod is-hot" data-cat="데스크·소품" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_89/1796707165669ndhUs_JPEG/130840000796996151_1518568094.jpg?type=f750_750" alt="모니터 상단 선반 2개 세트 무타공 공유기 셋톱박스 거치대" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -545,7 +716,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="뷰티소품" data-hot="1">
+        <article class="prod is-hot" data-cat="뷰티소품" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_67/1796707115943L1VDk_JPEG/42026295885059592_1637404777.jpg?type=f750_750" alt="천연 원목 괄사빗 3개 세트 두피 마사지 빗" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -559,7 +730,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="수납·정리" data-hot="1">
+        <article class="prod is-hot" data-cat="수납·정리" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_259/1796707120447r0WTz_JPEG/59172335574478402_1118684861.jpg?type=f750_750" alt="속옷 양말 정리함 2개 세트 서랍 칸막이 수납함" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -573,7 +744,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="수납·정리" data-hot="1">
+        <article class="prod is-hot" data-cat="수납·정리" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_271/1796707126093JuRWe_JPEG/6620568221325905_1932618505.jpg?type=f750_750" alt="세탁기 자석 선반 2개 세트 무타공 냉장고 정리대" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -587,7 +758,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="수납·정리" data-hot="1">
+        <article class="prod is-hot" data-cat="수납·정리" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_217/1796707153941Ep247_JPEG/121990020583626506_663197702.jpg?type=f750_750" alt="문 뒤 도어행거 3단 4개 세트 무타공 옷걸이 후크" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -601,7 +772,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="수납·정리" data-hot="1">
+        <article class="prod is-hot" data-cat="수납·정리" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_120/1796707158938jJkdA_JPEG/130840003053048329_1297400992.jpg?type=f750_750" alt="침대 틈새 수납백 3개 세트 침대옆 포켓 원룸 정리" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -615,7 +786,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="수납·정리" data-hot="1">
+        <article class="prod is-hot" data-cat="수납·정리" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_145/1796707143402thcef_JPEG/59172358524855618_698733603.jpg?type=f750_750" alt="특대형 압축팩 6매 세트 130x90 이불 패딩 정리" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -629,7 +800,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="주방·생활" data-hot="1">
+        <article class="prod is-hot" data-cat="주방·생활" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_70/17967071378223d7XL_JPEG/130839957973424000_1703910953.jpg?type=f750_750" alt="국산 싱크롤 식기건조 선반 5개 세트 싱크대 물빠짐" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -643,7 +814,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="주방·생활" data-hot="1">
+        <article class="prod is-hot" data-cat="주방·생활" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_233/17967071490867OFea_JPEG/121907241780894206_509864463.jpg?type=f750_750" alt="규조토 드라잉 매트 4장 세트 식기건조 싱크대 물기흡수" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -657,7 +828,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="세탁·건조" data-hot="1">
+        <article class="prod is-hot" data-cat="세탁·건조" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_296/1796707175226zdOfr_JPEG/38164770411271396_294365102.jpg?type=f750_750" alt="빨래 접기판 2개 세트 옷접기 폴더 티셔츠 정리" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -671,7 +842,7 @@
             </div>
           </div>
         </article>
-        <article class="prod is-hot" data-cat="세탁·건조" data-hot="1">
+        <article class="prod is-hot" data-cat="세탁·건조" data-hot="1" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261208_214/1796707185146XWFAy_JPEG/130839976267113084_876880337.jpg?type=f750_750" alt="문걸이 미니 빨래건조대 무타공 접이식 수건 원룸" loading="lazy"><span class="rank hot">🔥 핫한 오늘템</span><span class="new">NEW</span>
           </div>
@@ -685,7 +856,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="수납·정리" data-hot="0">
+        <article class="prod" data-cat="수납·정리" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_205/1796645861909khq3A_JPEG/130778840028232445_1224832655.jpg?type=f750_750" alt="자석 2단 신발정리대 무타공 너비조절 현관 신발장 거치대 2세트" loading="lazy">
           </div>
@@ -699,7 +870,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="패션잡화" data-hot="0">
+        <article class="prod" data-cat="패션잡화" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_181/1796644653838Ocnys_JPEG/18005104916138509_447086405.jpg?type=f750_750" alt="모조 캐시미어 롱 목도리 빅사이즈 겨울 머플러 2개 세트" loading="lazy">
           </div>
@@ -713,7 +884,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="패션잡화" data-hot="0">
+        <article class="prod" data-cat="패션잡화" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_53/1796644217276YJb80_JPEG/141973893103153816_531183902.jpg?type=f750_750" alt="수면양말 6켤레 세트 논슬립 미끄럼방지 겨울 보온 양말" loading="lazy">
           </div>
@@ -727,7 +898,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="차량·수납" data-hot="0">
+        <article class="prod" data-cat="차량·수납" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_60/1796643791312udT53_JPEG/82492871830860747_1297821618.jpg?type=f750_750" alt="가죽 트렁크 정리함 접이식 차량 수납함 세차가방 다용도" loading="lazy">
           </div>
@@ -741,7 +912,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="데스크·소품" data-hot="0">
+        <article class="prod" data-cat="데스크·소품" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_104/1796636861710CY10X_JPEG/2344870741392592_1487402431.jpg?type=f750_750" alt="브릭 만년 달력 탁상 캘린더 데스크테리어 감성 인테리어 소품" loading="lazy">
           </div>
@@ -755,7 +926,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="데스크·소품" data-hot="0">
+        <article class="prod" data-cat="데스크·소품" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_272/1796641474628iSmNK_JPEG/123454369462933447_1324427461.jpg?type=f750_750" alt="모니터 받침대 50cm 데스크 선반 원목 상판 노트북 거치대 책상정리" loading="lazy">
           </div>
@@ -769,7 +940,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="주방·생활" data-hot="0">
+        <article class="prod" data-cat="주방·생활" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_6/1796635602654t42uY_JPEG/123448497480134484_543908136.jpg?type=f750_750" alt="듀얼 채반 2개 세트 야채 세척볼 과일 쌀 물빠짐 바구니" loading="lazy">
           </div>
@@ -783,7 +954,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="뷰티소품" data-hot="0">
+        <article class="prod" data-cat="뷰티소품" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_298/1796634990357IO4te_JPEG/123447885193775233_1074099342.jpg?type=f750_750" alt="메이크업 브러쉬 8종 세트 가죽케이스 2개 화장솔 휴대용" loading="lazy">
           </div>
@@ -797,7 +968,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="수납·정리" data-hot="0">
+        <article class="prod" data-cat="수납·정리" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_19/1796634603992wiIel_JPEG/15398390863002852_616377332.jpg?type=f750_750" alt="이동식 트롤리 3단 2개 세트 틈새 수납장 주방 세탁실 정리" loading="lazy">
           </div>
@@ -811,7 +982,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="겨울 보온" data-hot="0">
+        <article class="prod" data-cat="겨울 보온" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_35/17966305112872Te2U_JPEG/130763374414124964_1275873135.jpg?type=f750_750" alt="남성 기모 내의 상하세트 방한 내복 스포츠 타이즈 겨울 작업복" loading="lazy">
           </div>
@@ -825,7 +996,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="겨울 보온" data-hot="0">
+        <article class="prod" data-cat="겨울 보온" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_24/1796629418876QnvYU_JPEG/123442313697238026_727477416.jpg?type=f750_750" alt="꽈배기 양털이불 겨울 극세사 담요 100x150 150x200 소파 침대 블랭킷" loading="lazy">
           </div>
@@ -839,7 +1010,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="겨울 보온" data-hot="0">
+        <article class="prod" data-cat="겨울 보온" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_249/1796628650434SvFbd_JPEG/82477730954851440_557586494.jpg?type=f750_750" alt="소가죽 오토바이 방한장갑 겨울 라이더 배달 바이크 글러브" loading="lazy">
           </div>
@@ -853,7 +1024,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="주방·생활" data-hot="0">
+        <article class="prod" data-cat="주방·생활" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_14/1796628418271oCqMp_JPEG/51250156264186145_1879538188.jpg?type=f750_750" alt="스텐304 대용량 텀블러 1.2L 빨대 손잡이 보온보냉 물통 차량용" loading="lazy">
           </div>
@@ -867,7 +1038,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="겨울 보온" data-hot="0">
+        <article class="prod" data-cat="겨울 보온" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_168/1796628207998FWcfE_JPEG/130761176124138943_863581958.jpg?type=f750_750" alt="기모 발열 내의 상하세트 남녀공용 겨울 내복 타이즈 빅사이즈" loading="lazy">
           </div>
@@ -881,7 +1052,7 @@
             </div>
           </div>
         </article>
-        <article class="prod" data-cat="문구·다이어리" data-hot="0">
+        <article class="prod" data-cat="문구·다이어리" data-hot="0" data-winter="0">
           <div class="thumb">
             <img src="https://shop-phinf.pstatic.net/20261207_52/17966225113293kOdf_JPEG/80433410217365949_1932366775.jpg?type=f750_750" alt="2027 다이어리 A5 먼슬리 플래너 3권 세트 연간 스케줄러 업무용 노트" loading="lazy">
           </div>
@@ -984,7 +1155,7 @@
 
       <p class="shop-note">
         <span>🛒</span>
-        <span><b>위 「내 스토어」 31종은 스마트스토어에서 바로 결제할 수 있습니다.</b> 이 자리는 각 브랜드 공식 판매 페이지로 연결합니다.
+        <span><b>위 「내 스토어」 39종은 스마트스토어에서 바로 결제할 수 있습니다.</b> 이 자리는 각 브랜드 공식 판매 페이지로 연결합니다.
         (대가성 광고·제휴 링크는 넣지 않았습니다.)</span>
       </p>
     </div>
@@ -1120,7 +1291,7 @@
   })();
 </script>
 <script>
-  /* 카테고리 필터 — 31종 정리 */
+  /* 카테고리 필터 — 39종(겨울 핫템 8 · 핫한 오늘템 16) */
   (function () {
     var chips = document.querySelectorAll('.cats [data-cat]');
     var cards = document.querySelectorAll('#storeGrid .prod');
@@ -1131,7 +1302,9 @@
       var shown = 0;
       cards.forEach(function (c) {
         var ok = cat === 'all'
-          || (cat === 'hot' ? c.dataset.hot === '1' : c.dataset.cat === cat);
+          || (cat === 'hot' ? c.dataset.hot === '1'
+            : cat === 'winter' ? c.dataset.winter === '1'
+            : c.dataset.cat === cat);
         c.hidden = !ok;
         if (ok) shown++;
       });
@@ -1141,9 +1314,13 @@
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
       if (note) {
+        var lead = cat === 'winter' ? '❄️ 겨울 핫템 <b>' + shown + '종</b>'
+          : cat === 'hot' ? '🔥 핫한 오늘템 <b>' + shown + '종</b>'
+          : cat === 'all' ? '<b>' + shown + '종</b> 전체'
+          : '<b>' + shown + '종</b>';
         note.innerHTML = cat === 'all'
           ? '<b>' + shown + '종</b> 전체 표시 중'
-          : '<b>' + shown + '종</b> 표시 중 · 전체 ' + total + '종';
+          : lead + ' 표시 중 · 전체 ' + total + '종';
       }
     }
 
@@ -1157,8 +1334,14 @@
     document.querySelectorAll('.js-hot-jump').forEach(function (a) {
       a.addEventListener('click', function () { apply('hot'); });
     });
+    document.querySelectorAll('.js-winter-jump').forEach(function (a) {
+      a.addEventListener('click', function () { apply('winter'); });
+    });
 
+    function fromHash() { if (location.hash === '#winter') apply('winter'); }
     apply('all');
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
   })();
 </script>
 </body>

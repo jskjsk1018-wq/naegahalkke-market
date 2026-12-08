@@ -1,0 +1,4 @@
+
+# secrets - never commit
+.commerce_api.json
+.env
