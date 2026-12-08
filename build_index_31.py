@@ -311,6 +311,17 @@ def main():
         '<b>위 「내 스토어」 31종은 스마트스토어에서 바로 결제할 수 있습니다.</b>',
     )
 
+    # 5-1) 헤더 스토어 버튼·푸터 링크 문구
+    doc = doc.replace(
+        '<a class="pill js-store-cta" href="#products">스마트스토어 준비 중</a>',
+        '<a class="pill js-store-cta" href="https://smartstore.naver.com/petttman" '
+        'target="_blank" rel="noopener nofollow">스마트스토어 가기</a>',
+    )
+    doc = doc.replace(
+        '<a href="#products">오늘의 핫템</a>',
+        '<a href="#products">브랜드 비교 픽</a>',
+    )
+
     # 6) 메타 설명
     doc = doc.replace(
         'content="내가할게 마켓 — 온잇픽(I\'m on it)이 직접 비교하고 평점·리뷰까지 확인한 1~2만 원대 생활 핫템만 모았습니다."',
