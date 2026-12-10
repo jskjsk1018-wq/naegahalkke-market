@@ -411,7 +411,6 @@ def render_index() -> str:
     )
     latest = max(p["date"] for p in posts) if posts else date.today().isoformat()
     return head_html + f"""
-<main id="main">
   <section class="mz-hero">
     <div class="wrap">
       <p class="eyebrow">MAGAZINE · 온잇픽이 쓰는 비교 노트</p>
@@ -432,7 +431,6 @@ def render_index() -> str:
       </div>
     </div>
   </section>
-</main>
 """ + FOOTER.replace("{TODAY}", date.today().isoformat())
 
 
