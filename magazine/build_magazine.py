@@ -214,12 +214,33 @@ def render_section(s: dict) -> str:
     return "\n".join(out)
 
 
+
+def deal_row(pr: dict) -> str:
+    """오늘의 특가 줄 (posts.json product.deal 이 있을 때만)."""
+    d = pr.get("deal")
+    if not d:
+        return ""
+    return (f'<div class="bb-deal"><span class="dtag">🔥 오늘의 특가</span>'
+            f'<b>{esc(d["price"])}</b><span class="dwas">정가 {esc(pr["price"])}</span>'
+            f'<span class="duntil">{esc(d["until"])}까지</span></div>'
+            f'<p class="bb-note">특가는 스토어 결제 화면에 적용됩니다. 본문·표의 가격은 정가 기준입니다.</p>')
+
+
+def price_line(pr: dict, sep: str = " · ") -> str:
+    d = pr.get("deal")
+    if d:
+        return (f'🔥 오늘의 특가 {esc(d["price"])} <s>{esc(pr["price"])}</s>'
+                f'{esc(sep)}{esc(d["note"])}')
+    return f'{esc(pr["price"])}{esc(sep)}{esc(pr["priceNote"])}'
+
+
 def buybox(post: dict, *, compact: bool = False) -> str:
     pr = post["product"]
     opts = "".join(f"<span>{o}</span>" for o in pr.get("options", []))
     return f"""<div class="buybox">
   <div class="bb-top"><span class="bb-name">{esc(pr['name'])}</span></div>
   <div class="bb-top"><span class="bb-price">{esc(pr['price'])}<small>{esc(pr['priceNote'])}</small></span></div>
+  {deal_row(pr)}
   {f'<div class="opts">{opts}</div>' if opts else ''}
   <a class="btn-buy" href="{pr['url']}" target="_blank" rel="noopener nofollow">스마트스토어에서 구매하기 →</a>
 </div>"""
@@ -344,7 +365,7 @@ def render_post(post: dict, others: list[dict]) -> str:
   </div>
 
   <div class="cta-box">
-    <b>{esc(post['product']['price'])} · {esc(post['product']['priceNote'])}</b>
+    <b>{price_line(post['product'])}</b>
     <p>결제·배송·반품은 내가할게 마켓 스토어에서 처리됩니다. 알림받기를 눌러두면 할인 쿠폰 안내를 받을 수 있습니다.</p>
     <div class="row">
       <a class="btn-buy" href="{post['product']['url']}" target="_blank" rel="noopener nofollow">스토어에서 보기 →</a>
@@ -396,7 +417,7 @@ def render_index() -> str:
         <span class="tag">{esc(p['category'])}</span>
       </div>
       <div class="pb">
-        <span class="pc-price">{esc(p['product']['price'])} · {esc(p['product']['priceNote'])}</span>
+        <span class="pc-price">{price_line(p['product'])}</span>
         <h2>{esc(p['title'])}</h2>
         <p class="pc-ex">{esc(p['excerpt'])}</p>
         <span class="pc-more">읽어보기</span>
@@ -484,7 +505,7 @@ def home_block() -> str:
       <a class="mz-card" href="magazine/{p['slug']}.html">
         <div class="mz-ph"><img src="magazine/{p['thumb']}" alt="{esc(p['product']['name'])}" loading="lazy" width="780" height="780"><span class="mz-cat">{esc(p['category'])}</span></div>
         <div class="mz-txt">
-          <span class="mz-price">{esc(p['product']['price'])}</span>
+          <span class="mz-price">{price_line(p['product'], ' · ')}</span>
           <h3>{esc(p['title'].split('|')[0].strip())}</h3>
           <p>{esc(p['excerpt'])}</p>
         </div>

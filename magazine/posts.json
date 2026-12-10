@@ -20,6 +20,7 @@
         "name": "수도 동파방지 커버 4개 세트 (야외 수도꼭지 보온 덮개)",
         "price": "12,900원",
         "priceNote": "소형 4개 기준 · 한 개 3,225원 · 무료배송",
+        "deal": {"price": "9,100원", "note": "소형 4개 기준 · 한 개 2,275원", "until": "12월 14일 23:59", "off": "29%"},
         "options": ["소형 4개 12,900원", "소형 2 + 대형 2 15,900원", "대형 4개 18,900원"],
         "url": "https://smartstore.naver.com/petttman/products/13934379583",
         "image": "img/water-pipe-cover-04.jpg"
@@ -140,6 +141,7 @@
         "name": "가구 옮기기 만능지렛대 2세트 (슬라이더 패드 8개)",
         "price": "19,900원",
         "priceNote": "2세트 · 세트당 9,950원 · 무료배송",
+        "deal": {"price": "12,800원", "note": "2세트 기준 · 세트당 6,400원", "until": "12월 14일 23:59", "off": "35%"},
         "options": ["2세트 19,900원", "제주 +3,000원", "도서산간 +5,000원"],
         "url": "https://smartstore.naver.com/petttman/products/13940103012",
         "image": "img/furniture-lifter-01.jpg"
@@ -260,6 +262,7 @@
         "name": "거꾸로캡 펌프캡 6종 3세트 (모두 18개)",
         "price": "21,900원",
         "priceNote": "6종 3세트 = 18개 · 개당 1,217원 · 무료배송",
+        "deal": {"price": "10,600원", "note": "6종 3세트 = 18개 · 개당 589원", "until": "12월 14일 23:59", "off": "51%"},
         "options": ["지름 2.3cm", "지름 2.7cm", "지름 3.2cm"],
         "url": "https://smartstore.naver.com/petttman/products/13940104790",
         "image": "img/upside-down-cap-03.jpg"
