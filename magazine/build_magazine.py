@@ -28,6 +28,8 @@ CSS_HREF = "assets/magazine.css"
 
 HOME_START = "<!-- MAGAZINE:HOME:START (magazine/build_magazine.py 가 생성) -->"
 HOME_END = "<!-- /MAGAZINE:HOME:END -->"
+MOTAG = "<!-- MAGAZINE:MOBILE-NAV -->"
+MOTAG_END = "<!-- /MAGAZINE:MOBILE-NAV -->"
 CSSMK_START = "<!-- MAGAZINE:CSS:START (magazine/build_magazine.py 가 생성) -->"
 CSSMK_END = "<!-- /MAGAZINE:CSS:END -->"
 
@@ -75,7 +77,8 @@ def abs_url(path: str) -> str:
 
 # ────────────────────────────────────────────────────────────── 머리말
 def head(post: dict | None, *, title: str, desc: str, canon: str, image: str,
-         og_type: str, extra_ld: list[dict], tags: list[str] | None = None) -> str:
+         og_type: str, extra_ld: list[dict], tags: list[str] | None = None,
+         back_href: str = "index.html", back_label: str = "← 매거진 목록") -> str:
     og_image = abs_url(image)
     tag_meta = "".join(f'\n<meta property="article:tag" content="{esc(t)}">' for t in (tags or []))
     ld = "\n".join(
@@ -129,7 +132,7 @@ def head(post: dict | None, *, title: str, desc: str, canon: str, image: str,
       <img src="../assets/mark.png" alt="{esc(BRAND)} 로고">
       <span>{esc(BRAND)}<small>MAGAZINE · I'M ON IT</small></span>
     </a>
-    <a class="back" href="index.html">← 매거진 목록</a>
+    <a class="back" href="{back_href}">{back_label}</a>
     <a class="pill" href="{STORE}" target="_blank" rel="noopener nofollow">스마트스토어 가기</a>
   </div>
 </header>
@@ -408,6 +411,8 @@ def render_index() -> str:
         image="magazine/" + posts[0]["thumb"] if posts else "assets/banner.jpg",
         og_type="website",
         extra_ld=ld,
+        back_href="../index.html",
+        back_label="← 쇼핑 홈",
     )
     latest = max(p["date"] for p in posts) if posts else date.today().isoformat()
     return head_html + f"""
@@ -456,6 +461,19 @@ HOME_CSS = f"""{CSSMK_START}
     padding:12px 20px; border-radius:12px}}
   .mz-more a.mz-all:hover{{background:var(--navy-2)}}
   .mz-more span{{font-size:13px; color:var(--muted)}}
+  .mz-quick{{display:none}}
+  @media (max-width:960px){{
+    .mz-quick{{display:inline-flex; align-items:center; gap:4px; margin-left:auto;
+      background:var(--yellow-soft); color:var(--navy); border:1px solid #EBD9A8;
+      font-size:12.5px; font-weight:800; padding:8px 12px; border-radius:999px; white-space:nowrap}}
+    .mz-quick:hover{{background:var(--yellow)}}
+    .bar .pill{{margin-left:8px}}
+  }}
+  @media (max-width:480px){{
+    .bar{{gap:8px}}
+    .mz-quick{{font-size:11.5px; padding:6px 10px}}
+    .bar .pill{{font-size:11.5px; padding:8px 10px}}
+  }}
   @media (max-width:960px){{ .mz-sec .mz-grid{{grid-template-columns:1fr}} .mz-sec{{padding:52px 0}} }}
 </style>
 {CSSMK_END}"""
@@ -514,6 +532,14 @@ def patch_home() -> None:
         doc = doc.replace(
             '<a href="#products">브랜드 비교 픽</a>',
             '<a href="#products">브랜드 비교 픽</a>\n      <a href="magazine/">📰 매거진</a>',
+            1,
+        )
+
+    # 3-1) 모바일에서는 상단 메뉴가 숨으므로, 헤더에 매거진 빠른 링크를 둔다
+    if MOTAG not in doc:
+        doc = doc.replace(
+            '<a class="pill js-store-cta" href="https://smartstore.naver.com/petttman"',
+            f'{MOTAG}<a class="mz-quick" href="magazine/">📰 매거진</a>{MOTAG_END}\n    <a class="pill js-store-cta" href="https://smartstore.naver.com/petttman"',
             1,
         )
 
