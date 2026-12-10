@@ -342,9 +342,11 @@ else:
     html = html.replace("\n</main>", "\n" + faq_block + "\n</main>", 1)
 
 # ── 7) h1 에 의미 보강(화면 변화 없음) ────────────────────────────────
+# 여러 번 실행해도 sr 스팬이 쌓이지 않게, 쌓여 있으면 하나만 남기고 다시 넣는다.
+SR = '<span class="sr"> — 온잇픽이 고른 생활 핫템 셀렉트숍</span>'
 html = re.sub(
-    r"(<h1>내가할게<br><span class=\"hl\">마켓</span>)",
-    r'\1<span class="sr"> — 온잇픽이 고른 생활 핫템 셀렉트숍</span>',
+    r"(<h1>내가할게<br><span class=\"hl\">마켓</span>)(?:<span class=\"sr\">[^<]*</span>)*",
+    r"\1" + SR,
     html, count=1,
 )
 
@@ -366,7 +368,10 @@ if 'href="#faq"' not in html:
     )
 
 # ── 11) 푸터에 최신 갱신일 + 블로그 링크 ───────────────────────────────
+# 반복 실행 시 '최종 업데이트'가 쌓이지 않도록 기존 것을 모두 지우고 하나만 넣는다.
+html = re.sub(r"(?: · 최종 업데이트 <time[^>]*>[^<]*</time>)+", "", html)
 html = html.replace("© 2026 내가할게 마켓", f'© 2026 내가할게 마켓 · 최종 업데이트 <time datetime="{TODAY}">{TODAY}</time>')
+html = re.sub(r"(?: · 최종 업데이트 <time[^>]*>[^<]*</time>){2,}", f' · 최종 업데이트 <time datetime="{TODAY}">{TODAY}</time>', html)
 
 P.write_text(html, encoding="utf-8")
 
@@ -378,6 +383,18 @@ Sitemap: {SITE}sitemap.xml
 """
 (BASE / "robots.txt").write_text(robots, encoding="utf-8")
 
+# 매거진 글은 magazine/build_magazine.py 가 만든 목록을 그대로 이어 붙인다(지워지지 않게).
+mag_urls = []
+mag_posts = BASE / "magazine" / "posts.json"
+if mag_posts.exists():
+    import json as _json
+    _mz = _json.loads(mag_posts.read_text(encoding="utf-8"))
+    _b = _mz["site"]["base"].rstrip("/") + "/"
+    _items = sorted(_mz["posts"], key=lambda p: p["date"], reverse=True)
+    if _items:
+        mag_urls.append((f"{_b}magazine/", _items[0]["date"], "daily", "0.9"))
+        mag_urls += [(f"{_b}magazine/{p['slug']}.html", p["date"], "weekly", "0.8") for p in _items]
+
 sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
@@ -386,8 +403,11 @@ sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-</urlset>
 """
+for _u, _m, _c, _pr in mag_urls:
+    sitemap += (f"  <url>\n    <loc>{_u}</loc>\n    <lastmod>{_m}</lastmod>\n"
+                f"    <changefreq>{_c}</changefreq>\n    <priority>{_pr}</priority>\n  </url>\n")
+sitemap += "</urlset>\n"
 (BASE / "sitemap.xml").write_text(sitemap, encoding="utf-8")
 
 print(f"ok: 상품 {n_store}종 · 가격 {pmin:,}~{pmax:,}원 · FAQ {len(faq)}개 · {P}")
