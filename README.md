@@ -42,6 +42,19 @@ const STORE = {
 
 가격·평점은 확인한 날짜를 함께 적어 두세요. (페이지 하단에 기준 문구가 있습니다.)
 
+## SEO·GEO 보강 (상품을 바꾼 뒤 한 번)
+
+```bash
+python3 seo/seo_enhance.py
+```
+
+`index.html` 안의 `<!-- SEO:GEO ... -->` 블록과 `robots.txt`·`sitemap.xml`을 현재 상품 목록 기준으로 다시 만듭니다. 반복 실행해도 중복되지 않습니다.
+
+- `<head>`: title·description·canonical·robots·OG(1200×630 `assets/og_1200x630.jpg`)·twitter·preconnect
+- JSON-LD `@graph`: Organization(OnlineStore) · WebSite · WebPage · ItemList(전 상품 Product/Offer) · FAQPage
+- 본문: 「한눈에 보기」 사실 표 · 「자주 묻는 질문」 8문항 · 「더 읽어보면 좋은 글」(생활혜택 노트 3편)
+- 상품을 추가/삭제하면 이 스크립트만 돌리면 표·JSON-LD 숫자가 함께 맞춰집니다.
+
 ## 배포(수정 후)
 
 ```bash
