@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jskjsk1018-wq.github.io/naegahalkke-market/sitemap.xml
+
+User-agent: *
+Disallow: /blog-copy.html
