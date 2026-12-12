@@ -7,14 +7,15 @@ A = open("blog/2026-12-13-a-body.html", encoding="utf-8").read().strip()
 B = open("blog/2026-12-13-b-body.html", encoding="utf-8").read().strip()
 
 TITLE_A = "잠든 내 돈 15조 5,300억 — 보험금·휴면예금·국세환급금·카드포인트 4곳 조회법"
-TITLE_B = "촉법소년 14세에서 13세로 — 73년 만의 기준 변경, 실제로 달라지는 것"
+TITLE_B = "SNS 라이브 판매 10곳 중 6곳 판매자 신원 없음 — 선입금 계좌이체가 함정인 이유"
 TAGS_A = ("#숨은보험금 #내보험찾아줌 #휴면예금 #휴면예금찾아줌 #국세환급금 #미수령환급금 "
           "#카드포인트 #카드포인트현금화 #잠든돈 #숨은돈찾기 #소멸시효 #정부24 "
           "#서민금융진흥원 #연말정산 #내돈찾기 #생활비절약 #금융꿀팁 #환급금조회 "
           "#12월혜택 #생활혜택노트")
-TAGS_B = ("#촉법소년 #형사미성년자 #소년법 #형법제9조 #보호처분 #소년원 #연령하향 "
-          "#13세 #법무부 #소년보호 #피해자보호 #형사책임 #소년법개정 #가석방없는무기형 "
-          "#청소년범죄 #사회이슈 #찬반 #법률상식 #논란과황당사이 #생활혜택노트")
+TAGS_B = ("#SNS라이브커머스 #라이브판매 #소비자원 #청약철회 #7일청약철회 #환불거부 "
+          "#전자상거래법 #계좌이체사기 #선입금 #카드결제 #할부항변권 # 여신전문금융업법 "
+          "#가품판매 #판매자신원 #1372 #소비자피해 #플랫폼책임 #온라인쇼핑 "
+          "#논란과황당사이 #생활혜택노트")
 
 s = open(PAGE, encoding="utf-8").read()
 
@@ -70,7 +71,7 @@ section_a = f'''  <!-- ================= 글 1 ================= -->
     <div class="ph">
       <span class="num">글 2 · 사회 논란</span>
       <h2>{TITLE_B}</h2>
-      <div class="meta"><span>본문 약 5,500자(공백 포함)</span><span>사진 2장</span><span>태그 20개</span></div>
+      <div class="meta"><span>본문 약 5,650자(공백 포함)</span><span>사진 2장</span><span>태그 20개</span></div>
     </div>
 
     <div class="row">
@@ -90,15 +91,15 @@ section_a = f'''  <!-- ================= 글 1 ================= -->
       <div class="t">3 · 사진 2장 (본문 📷 자리에 넣기)</div>
       <div class="imgrow">
         <div class="imgcard">
-          <a class="pic" href="assets/blog/culpa_age_hero.jpg" target="_blank" rel="noopener"><img src="assets/blog/culpa_age_hero.jpg" alt="형사미성년자 14세에서 13세 표지" loading="lazy"></a>
+          <a class="pic" href="assets/blog/live_shopping_hero.jpg" target="_blank" rel="noopener"><img src="assets/blog/live_shopping_hero.jpg" alt="SNS 라이브 판매 실태 표지" loading="lazy"></a>
           <div class="cap">사진 1 · 표지
-            <a class="dl" href="assets/blog/culpa_age_hero.jpg" download="촉법소년_사진1.jpg">저장</a>
+            <a class="dl" href="assets/blog/live_shopping_hero.jpg" download="라이브판매_사진1.jpg">저장</a>
           </div>
         </div>
         <div class="imgcard">
-          <a class="pic" href="assets/blog/culpa_age_stats.jpg" target="_blank" rel="noopener"><img src="assets/blog/culpa_age_stats.jpg" alt="촉법소년 통계 카드" loading="lazy"></a>
+          <a class="pic" href="assets/blog/live_shopping_law.jpg" target="_blank" rel="noopener"><img src="assets/blog/live_shopping_law.jpg" alt="전자상거래법 기한 카드" loading="lazy"></a>
           <div class="cap">사진 2 · 통계
-            <a class="dl" href="assets/blog/culpa_age_stats.jpg" download="촉법소년_사진2.jpg">저장</a>
+            <a class="dl" href="assets/blog/live_shopping_law.jpg" download="라이브판매_사진2.jpg">저장</a>
           </div>
         </div>
       </div>
