@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """홈페이지(index.html) 2026-12-16 갱신:
 1) 12/15 신상 3종(No.86~88)에 「오늘의 특가」 배지 + 할인가(정가 취소선) + JSON-LD price 갱신
 2) 특가 30종 → 33종 (title/meta/og/band/본문)

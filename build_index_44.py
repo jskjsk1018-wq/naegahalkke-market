@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """index.html 39종 → 44종 (겨울 양말 5종 추가)
 - 양말 5종: 카드 맨 앞 · 카테고리 '겨울 보온' · data-winter=1 · data-socks=1
 - ❄️ 겨울 핫템 필터 8 → 13, 🧦 겨울 양말 5 전용 칩 추가

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 # 네이버 데이터랩 쇼핑인사이트 분야별 인기검색어 수집 (429 재시도 포함)
 import json, sys, time, random, urllib.request, urllib.parse, http.cookiejar
 

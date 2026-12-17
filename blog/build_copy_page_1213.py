@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """blog-copy.html 에 2026-12-13 새 글 2편(잠든 돈 / 촉법소년)을 글 1·2로 반영"""
 import io
 

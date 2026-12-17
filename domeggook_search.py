@@ -1,3 +1,5 @@
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 import urllib.request, urllib.parse, re, http.cookiejar, gzip, sys, time, json
 UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 CJ=http.cookiejar.CookieJar(); OP=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(CJ))

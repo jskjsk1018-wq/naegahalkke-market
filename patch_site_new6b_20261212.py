@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """홈페이지(index.html)에 2026-12-12 2차 신상 6종(No.66~71) 반영.
 - 그리드 맨 앞에 6장 추가 · 배지 `🆕 12/12 2차` · is-deal(특가)
 - 칩 `🆕 12/12 2차 6` + 필터(new12b) · 전체 65→71

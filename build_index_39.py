@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """index.html → 39종(기존 31 + 겨울 핫템 8) 반영
 - 카드 그리드 재생성(API 실측 데이터 기준)
 - ❄️ 겨울 핫템 8 필터 칩 · 전용 배너 섹션 · 필터 JS 추가

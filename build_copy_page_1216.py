@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """blog-copy.html — 2026-12-16 갱신.
 
 새 글 4편을 맨 앞(글 1~4)에 넣고 기존 4편을 글 5~8로 번호를 옮긴다.

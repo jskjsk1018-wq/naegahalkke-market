@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """'❄️ 겨울 핫템' 홈페이지 배너 v3 — 18종(한파 8 + 양말 세트 5 + 1켤레 낱개 5) 반영
 - PC 1920x400 / 모바일 750x600
 - v2(build_winter_hot_banner_13.py)의 배경·카드·눈송이 로직 그대로, 문구와 3번째 타일만 교체

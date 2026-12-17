@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """특가 종료일 12/14 → 12/31 일괄 치환 (성국님 2026-12-12 "특가기간 좀 더 늘리자 판매될 때까지는").
 
 - 대상: index.html, magazine/*.html, magazine/posts.json, sitemap 관련 없음

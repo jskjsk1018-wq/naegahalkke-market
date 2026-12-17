@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """index.html 31종 + '핫한 오늘템' 반영 빌더.
 
 - 상품명·가격·대표이미지: 커머스 API 조회 결과 `products31_20261208.json`

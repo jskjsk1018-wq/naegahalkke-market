@@ -1,3 +1,5 @@
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 import json, sys, time, random, urllib.request, urllib.parse, http.cookiejar
 UA=("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
 BASE="https://datalab.naver.com/shoppingInsight/"; API=BASE+"getCategoryKeywordRank.naver"

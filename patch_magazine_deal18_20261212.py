@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """매거진 「겨울 특가」 글을 12종 → 18종(12/12 신상 6종 추가)으로 갱신.
 
 posts.json 만 고치고 build_magazine.py 로 다시 그린다. 실패 시 아무것도 저장하지 않는다.

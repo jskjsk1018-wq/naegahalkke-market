@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """index.html 44종 → 49종 (샵엔샵몰 낱개 양말 1켤레 5종 추가)
 - 낱개 5종: 카드 맨 앞 · data-winter=1 · data-bait=1 · 배지 `🧦 낱개 N원`
 - ❄️ 겨울 핫템 필터 13 → 18, 🧦 낱개 양말 칩 신설, 🧦 양말 세트(기존 10켤레) 유지

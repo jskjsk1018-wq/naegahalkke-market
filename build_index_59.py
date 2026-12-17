@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """index.html 49종 → 59종 (2026-12-10 신상 10종 반영).
 
 - 신상 10종 카드: 그리드 맨 앞 · data-new10=1 · 배지 `🆕 12/10 신상`

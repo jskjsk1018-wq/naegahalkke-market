@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """내가할게 마켓 홈페이지 「매거진」 탭을 posts.json 하나로 다시 그린다.
 
 하는 일 (몇 번을 실행해도 결과가 같다)
@@ -159,7 +161,7 @@ FOOTER = f"""</main>
     <div class="f-bot">
       <span>이 페이지의 상품은 {esc(BRAND)}({esc(STORE)})에서 판매 중이며, 결제·배송·반품은 스마트스토어에서 처리됩니다.</span>
       <span>가격·구성은 글 작성 시점 기준이며, 실제 판매 조건은 스토어 상품 페이지를 따릅니다. 사진은 공급사 상세 이미지입니다.</span>
-      <span>© 2026 {esc(BRAND)} · 매거진 최종 갱신 <time datetime="{{TODAY}}">{{TODAY}}</time></span>
+      <span>© 2026 장성국 (Seongguk Jang) · {esc(BRAND)} · 매거진 최종 갱신 <time datetime="{{TODAY}}">{{TODAY}}</time></span>
     </div>
   </div>
 </footer>

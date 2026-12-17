@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 """index.html 에 SEO·GEO 보강 블록을 넣는다 (반복 실행해도 중복되지 않는다).
 
 넣는 것
@@ -370,7 +372,7 @@ if 'href="#faq"' not in html:
 # ── 11) 푸터에 최신 갱신일 + 블로그 링크 ───────────────────────────────
 # 반복 실행 시 '최종 업데이트'가 쌓이지 않도록 기존 것을 모두 지우고 하나만 넣는다.
 html = re.sub(r"(?: · 최종 업데이트 <time[^>]*>[^<]*</time>)+", "", html)
-html = html.replace("© 2026 내가할게 마켓", f'© 2026 내가할게 마켓 · 최종 업데이트 <time datetime="{TODAY}">{TODAY}</time>')
+html = html.replace("© 2026 장성국 (Seongguk Jang) · 내가할게 마켓", f'© 2026 장성국 (Seongguk Jang) · 내가할게 마켓 · 최종 업데이트 <time datetime="{TODAY}">{TODAY}</time>')
 html = re.sub(r"(?: · 최종 업데이트 <time[^>]*>[^<]*</time>){2,}", f' · 최종 업데이트 <time datetime="{TODAY}">{TODAY}</time>', html)
 
 P.write_text(html, encoding="utf-8")

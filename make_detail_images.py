@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 장성국 (Seongguk Jang). All Rights Reserved.
+# 본 소프트웨어 및 소스 코드는 저작권자의 사전 서면 허가 없이 복제, 수정, 배포, 역공학 또는 상업적으로 이용할 수 없습니다.
 # 내가할게 마켓 상세페이지 이미지 생성기 (1000px 폭, 세로 스크롤형)
 from PIL import Image, ImageDraw, ImageFont
 
