@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-label="2027 생활혜택 노트 매거진 일러스트">
+  <defs>
+    <filter id="sh1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#10263a" flood-opacity="0.14"/>
+    </filter>
+    <filter id="sh2" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#10263a" flood-opacity="0.13"/>
+    </filter>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf4ef"/>
+      <stop offset="1" stop-color="#dcece4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- soft background shapes -->
+  <ellipse cx="372" cy="292" rx="342" ry="252" fill="url(#mint)"/>
+  <circle cx="654" cy="86" r="62" fill="#f6e8c9" opacity="0.9"/>
+  <circle cx="86" cy="80" r="30" fill="#0e7c66" opacity="0.12"/>
+  <g fill="#0e7c66" opacity="0.22">
+    <circle cx="62" cy="188" r="4"/><circle cx="86" cy="188" r="4"/><circle cx="110" cy="188" r="4"/>
+    <circle cx="62" cy="212" r="4"/><circle cx="86" cy="212" r="4"/><circle cx="110" cy="212" r="4"/>
+    <circle cx="62" cy="236" r="4"/><circle cx="86" cy="236" r="4"/><circle cx="110" cy="236" r="4"/>
+  </g>
+
+  <!-- 2027 planner -->
+  <g transform="rotate(-4 290 300)" filter="url(#sh1)">
+    <rect x="118" y="92" width="330" height="428" rx="28" fill="#ffffff" stroke="#e6decd" stroke-width="2"/>
+    <path d="M118 120a28 28 0 0 1 28-28h274a28 28 0 0 1 28 28v50H118z" fill="#13293d"/>
+    <g fill="#ffffff" stroke="#13293d" stroke-width="6">
+      <circle cx="184" cy="92" r="11"/><circle cx="268" cy="92" r="11"/><circle cx="352" cy="92" r="11"/>
+    </g>
+    <text x="283" y="146" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#cfe6dd" letter-spacing="2">2027 생활혜택 노트</text>
+    <text x="283" y="278" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="116" font-weight="700" fill="#13293d" letter-spacing="-3">2027</text>
+    <rect x="234" y="298" width="98" height="6" rx="3" fill="#0e7c66"/>
+    <!-- checklist -->
+    <g transform="translate(160,346)">
+      <g>
+        <circle cx="15" cy="15" r="14" fill="#0e7c66"/>
+        <path d="M8 15 l5 5 l9 -11" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="44" y="4" width="196" height="13" rx="6.5" fill="#e9e2d3"/>
+        <rect x="44" y="25" width="126" height="8" rx="4" fill="#f1ece0"/>
+      </g>
+      <g transform="translate(0,68)">
+        <circle cx="15" cy="15" r="14" fill="#0e7c66"/>
+        <path d="M8 15 l5 5 l9 -11" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="44" y="4" width="162" height="13" rx="6.5" fill="#e9e2d3"/>
+        <rect x="44" y="25" width="186" height="8" rx="4" fill="#f1ece0"/>
+      </g>
+      <g transform="translate(0,136)">
+        <circle cx="15" cy="15" r="14" fill="#c9a94f"/>
+        <path d="M8 15 l5 5 l9 -11" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="44" y="4" width="176" height="13" rx="6.5" fill="#e9e2d3"/>
+        <rect x="44" y="25" width="112" height="8" rx="4" fill="#f1ece0"/>
+      </g>
+    </g>
+    <!-- check badge -->
+    <g transform="translate(416,88) rotate(8)">
+      <circle r="35" fill="#0e7c66"/>
+      <path d="M-15 1 l10 11 l21 -23" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- house support card -->
+  <g transform="rotate(4 574 214)" filter="url(#sh2)">
+    <rect x="466" y="120" width="218" height="186" rx="24" fill="#ffffff" stroke="#e6decd" stroke-width="2"/>
+    <g transform="translate(512,146)">
+      <path d="M0 60 L59 10 L118 60 Z" fill="#1c3d5a"/>
+      <rect x="14" y="58" width="90" height="58" rx="6" fill="#f4ecdc" stroke="#dcd1bd" stroke-width="2"/>
+      <rect x="49" y="80" width="21" height="36" rx="4" fill="#0e7c66"/>
+      <rect x="23" y="70" width="18" height="18" rx="3.5" fill="#efc35c"/>
+      <rect x="77" y="70" width="18" height="18" rx="3.5" fill="#efc35c"/>
+    </g>
+    <rect x="496" y="270" width="158" height="10" rx="5" fill="#edf3ef"/>
+  </g>
+
+  <!-- calculator -->
+  <g transform="rotate(-3 580 428)" filter="url(#sh1)">
+    <rect x="482" y="316" width="202" height="214" rx="26" fill="#13293d"/>
+    <rect x="502" y="336" width="162" height="54" rx="12" fill="#e9f4ef"/>
+    <text x="644" y="375" text-anchor="end" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="28" font-weight="800" fill="#0e7c66">204만</text>
+    <g>
+      <rect x="504" y="408" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="540" y="408" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="576" y="408" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="612" y="408" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="504" y="444" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="540" y="444" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="576" y="444" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="612" y="444" width="28" height="28" rx="8" fill="#1fa07e"/>
+      <rect x="504" y="480" width="28" height="28" rx="8" fill="#e5bb55"/>
+      <rect x="540" y="480" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="576" y="480" width="28" height="28" rx="8" fill="#2a4660"/>
+      <rect x="612" y="480" width="28" height="28" rx="8" fill="#2a4660"/>
+    </g>
+  </g>
+
+  <!-- coins -->
+  <g filter="url(#sh2)">
+    <ellipse cx="154" cy="516" rx="76" ry="19" fill="#b98224"/>
+    <rect x="78" y="486" width="152" height="30" fill="#d9a441"/>
+    <ellipse cx="154" cy="486" rx="76" ry="19" fill="#edc36a"/>
+    <rect x="90" y="458" width="128" height="28" fill="#d9a441"/>
+    <ellipse cx="154" cy="458" rx="64" ry="16" fill="#f2cd7c"/>
+    <rect x="104" y="432" width="100" height="26" fill="#d9a441"/>
+    <ellipse cx="154" cy="432" rx="50" ry="14" fill="#f6d78e"/>
+    <text x="154" y="439" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#8a5f12">₩</text>
+  </g>
+
+  <!-- leaf sprig -->
+  <g transform="translate(690,486) rotate(-18)" fill="#0e7c66">
+    <path d="M0 0 C10 -34 26 -60 54 -76 C44 -44 30 -18 0 0 Z" opacity="0.85"/>
+    <path d="M-8 20 C-30 -4 -46 -22 -52 -50 C-26 -34 -8 -12 8 16 Z" opacity="0.6"/>
+    <path d="M-2 8 C4 -12 18 -30 36 -42" fill="none" stroke="#0b6353" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>
